@@ -1,0 +1,33 @@
+{
+  "name": "com.vodeck.runtime",
+  "version": "2.0.0",
+  "displayName": "VODeck Runtime",
+  "description": "MIT-licensed O(1) dialogue voice-over playback and 60 Hz SmoothStep Music/Ambience ducking runtime for Unity (Native AudioSource/AudioMixer and optional FMOD Studio).",
+  "unity": "2021.3",
+  "license": "MIT",
+  "author": {
+    "name": "VODeck",
+    "url": "https://vodeck.dev"
+  },
+  "homepage": "https://vodeck.dev/for-unity/?utm_source=openupm&utm_medium=readme&utm_campaign=exp_sidecars",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vodeck-dev/vodeck-unity.git"
+  },
+  "keywords": [
+    "voice-over",
+    "dialogue",
+    "audio",
+    "ducking",
+    "fmod",
+    "ink",
+    "yarn-spinner"
+  ],
+  "samples": [
+    {
+      "displayName": "Ink & Yarn Spinner Integration Examples",
+      "description": "Drop-in bridge examples connecting Ink and Yarn Spinner line IDs to VODeckPlayer.",
+      "path": "Samples~/InkAndYarnExamples"
+    }
+  ]
+}
